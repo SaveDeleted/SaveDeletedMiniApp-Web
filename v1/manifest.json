@@ -1,0 +1,20 @@
+{
+  "version": "v1",
+  "files": {
+    "webk.css": {
+      "path": "v1/webk.css",
+      "size": 488133,
+      "integrity": "sha384-1v3pzS4KfYaMjhAHnGz2iVGi9JihVANeqoVErB2Ssfpr3WPiFPJ1A2+OZgd1Joss"
+    },
+    "app.min.js": {
+      "path": "v1/app.min.js",
+      "size": 186141,
+      "integrity": "sha384-fgder0Ht7sJBCPvILwBpw7axM3qNCzpNM3EOWZscG/0BnO5CHULS8S4SgZW9Ikxm"
+    },
+    "vendor/lottie_canvas.min.js": {
+      "path": "v1/vendor/lottie_canvas.min.js",
+      "size": 265947,
+      "integrity": "sha384-Wil5XJbYuEHR7vm75HoS3N7+pYDeibQDuoVn0Kl5+FJywJ7Y7sEdAYm+deAZgE0o"
+    }
+  }
+}
