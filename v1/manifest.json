@@ -1,10 +1,10 @@
 {
-  "version": "1796219420",
+  "version": "1796375205",
   "files": {
     "app.min.js": {
-      "sha256": "b9addb7592e9c8b969c6a2292c87a45147829cee4de86a2f8cb9568cd3d13629",
-      "sri": "sha384-UG4xV3OC/w87u8rXqnaGreQqevpAgjt+4YTbw89GJBoeQuGKEM1K4W3441vnFQx5",
-      "size": 206517
+      "sha256": "c7ca1d41cd34854ad59e290c3bbfd06b156939d1766ead35ad0d48079b1a1fd3",
+      "sri": "sha384-rTVZOOOk5E57lGwen3DXjfcdUi64SOgSuz2jstmK1+tLv8pKD83ms5W9v35mTC0E",
+      "size": 207470
     },
     "assets/fonts/KFOlCnqEu92Fr1MmEU9fABc4AMP6lbBP.woff2": {
       "sha256": "af2fdef955568dc79de38bfb097d53586855945811b638d6c41513bd62e25cc4",
